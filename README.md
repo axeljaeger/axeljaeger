@@ -8,4 +8,9 @@ Whether it's a **3D editor**, a **scientific visualization tool**, or a **high-p
 🛠️ Tech I enjoy working with:
 Angular • React • TypeScript • WebGL • BabylonJS  
 
+
+Available as [templates](./TEMPLATES.md)
+
 🎯 Always exploring better ways to connect people and complexity through thoughtful design.
+
+
